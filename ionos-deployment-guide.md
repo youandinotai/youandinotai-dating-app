@@ -2,7 +2,7 @@
 
 ## Account Details
 - **Email:** joshlcoleman@gmail.com
-- **Password:** REDACTED
+- **Password:** CHANGE_ME
 
 ## IONOS VPS Setup
 
@@ -38,8 +38,8 @@ systemctl enable REDACTEDql
 # Create database and user
 sudo -u REDACTED psql << EOF
 CREATE DATABASE dating_app;
-CREATE USER joshlcoleman WITH PASSWORD 'REDACTED';
-GRANT ALL PRIVILEGES ON DATABASE dating_app TO joshlcoleman;
+CREATE USER your_db_user WITH PASSWORD 'CHANGE_THIS_SECURE_PASSWORD';
+GRANT ALL PRIVILEGES ON DATABASE dating_app TO your_db_user;
 \q
 EOF
 
@@ -65,7 +65,7 @@ PORT=5000
 DATABASE_URL=REDACTED
 STRIPE_SECRET_KEY=sk_live_your_stripe_key_here
 VITE_STRIPE_PUBLIC_KEY=pk_live_your_stripe_public_key_here
-SESSION_SECRET=REDACTED
+SESSION_SECRET=CHANGE_THIS_SESSION_SECRET_MINIMUM_32_CHARACTERS
 REPLIT_DOMAINS=REDACTED.com
 EOF
 

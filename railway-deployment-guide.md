@@ -44,7 +44,7 @@ git push -u origin main
 NODE_ENV=REDACTED
 STRIPE_SECRET_KEY=sk_test_your_stripe_test_key_here
 VITE_STRIPE_PUBLIC_KEY=pk_test_your_stripe_public_key_here
-SESSION_SECRET=REDACTED
+SESSION_SECRET=CHANGE_THIS_SESSION_SECRET_MINIMUM_32_CHARACTERS
 ```
 
 5. **Get Your Railway URL**

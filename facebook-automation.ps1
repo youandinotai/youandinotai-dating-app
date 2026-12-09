@@ -4,7 +4,7 @@
 
 param(
     [string]$Email = "joshlcoleman@gmail.com",
-    [string]$Password = "REDACTED",
+    [string]$Password = "",
     [int]$MaxGroups = 50,
     [int]$DelayMinutes = 3
 )

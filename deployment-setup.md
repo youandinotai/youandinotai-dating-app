@@ -2,7 +2,7 @@
 
 ## IONOS Account Configuration
 **Email:** joshlcoleman@gmail.com  
-**Account Password:** REDACTED
+**Account Password:** CHANGE_ME
 
 ## Quick IONOS VPS Setup
 
@@ -48,10 +48,10 @@ PORT=5000
 DATABASE_URL=REDACTED
 STRIPE_SECRET_KEY=sk_live_your_stripe_key_here
 VITE_STRIPE_PUBLIC_KEY=pk_live_your_stripe_public_key_here
-SESSION_SECRET=REDACTED
+SESSION_SECRET=CHANGE_THIS_SESSION_SECRET_MINIMUM_32_CHARACTERS
 REPLIT_DOMAINS=REDACTED.com
-DB_USER=joshlcoleman
-DB_PASSWORD=REDACTED
+DB_USER=your_db_user
+DB_PASSWORD=your_db_password
 DB_NAME=dating_app
 EOF
 

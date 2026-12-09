@@ -75,17 +75,17 @@ s3.getBucketCors({Bucket: process.env.S3_BUCKET}, function(err, data) {})
 Si necesita variables de varias líneas, por ejemplo, claves privadas, ahora se admiten en la versión (`>= v15.0.0`) con saltos de línea:
 
 ```dosini
-PRIVATE_KEY="-----BEGIN RSA PRIVATE KEY-----
+PRIVATE_KEY="<YOUR_PRIVATE_KEY_PEM_LINE_1>
 ...
-Kh9NV...
+<YOUR_PRIVATE_KEY_PEM_LINE_2>
 ...
------END RSA PRIVATE KEY-----"
+<YOUR_PRIVATE_KEY_PEM_LINE_3>"
 ```
 
 Alternativamente, puede usar comillas dobles y usar el carácter `\n`:
 
 ```dosini
-PRIVATE_KEY="-----BEGIN RSA PRIVATE KEY-----\nKh9NV...\n-----END RSA PRIVATE KEY-----\n"
+PRIVATE_KEY="<YOUR_PRIVATE_KEY_LINE_1>\n<YOUR_PRIVATE_KEY_LINE_2>\n<YOUR_PRIVATE_KEY_LINE_3>\n"
 ```
 
 ### Comentarios

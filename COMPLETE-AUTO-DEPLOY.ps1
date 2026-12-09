@@ -243,7 +243,7 @@ services:
     environment:
       - NODE_ENV=REDACTED
       - DATABASE_URL=REDACTED
-      - SESSION_SECRET=REDACTED
+      - SESSION_SECRET=CHANGE_THIS_SESSION_SECRET_MINIMUM_32_CHARACTERS
       - STRIPE_SECRET_KEY=sk_test_your_stripe_secret_key_here
       - STRIPE_PUBLISHABLE_KEY=pk_test_your_stripe_publishable_key_here
       - REPL_ID=REDACTED-REDACTED
@@ -258,7 +258,7 @@ services:
     environment:
       - POSTGRES_DB=REDACTED_db
       - POSTGRES_USER=REDACTED
-      - POSTGRES_PASSWORD=REDACTED
+      - POSTGRES_PASSWORD=CHANGE_THIS_SECURE_PASSWORD
     volumes:
       - REDACTED_data:/var/lib/REDACTEDql/data
       - ./init.sql:/docker-entrypoint-initdb.d/init.sql
@@ -287,14 +287,14 @@ volumes:
 DATABASE_URL=REDACTED
 PGDATABASE=REDACTED_db
 PGUSER=REDACTED
-PGPASSWORD=REDACTED
+PGPASSWORD=CHANGE_THIS_SECURE_PASSWORD
 PGHOST=localhost
 PGPORT=5432
 
 # Application Configuration
 NODE_ENV=REDACTED
 PORT=5000
-SESSION_SECRET=REDACTED
+SESSION_SECRET=CHANGE_THIS_SESSION_SECRET_MINIMUM_32_CHARACTERS
 
 # Replit Auth Configuration
 REPL_ID=REDACTED-REDACTED
@@ -497,11 +497,11 @@ try {
     # Create database and user
     $env:PGPASSWORD = "REDACTED"
     & "C:\Program Files\PostgreSQL\14\bin\psql.exe" -U REDACTED -c "CREATE DATABASE REDACTED_db;" 2>$null
-    & "C:\Program Files\PostgreSQL\14\bin\psql.exe" -U REDACTED -c "CREATE USER REDACTED WITH PASSWORD 'REDACTED';" 2>$null
+    & "C:\Program Files\PostgreSQL\14\bin\psql.exe" -U REDACTED -c "CREATE USER REDACTED WITH PASSWORD 'CHANGE_THIS_SECURE_PASSWORD';" 2>$null
     & "C:\Program Files\PostgreSQL\14\bin\psql.exe" -U REDACTED -c "GRANT ALL PRIVILEGES ON DATABASE REDACTED_db TO REDACTED;" 2>$null
     
     # Initialize database schema
-    $env:PGPASSWORD = "REDACTED"
+    $env:PGPASSWORD = "CHANGE_THIS_SECURE_PASSWORD"
     & "C:\Program Files\PostgreSQL\14\bin\psql.exe" -U REDACTED -d REDACTED_db -f "init.sql" 2>$null
     
     Write-Host "✅ PostgreSQL database configured" -ForegroundColor Green

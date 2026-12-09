@@ -9,6 +9,7 @@ vite.config.ts.*
 .env
 .env.*
 *.env
+.env*
 attached_assets/*.env
 attached_assets/.env*
 C:\UandINotAI\.env
